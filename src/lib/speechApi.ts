@@ -10,15 +10,14 @@ export function speak(word: string) {
   speechSynthesis.cancel();
   speechSynthesis.speak(utterance);
 }
-let recognition: SpeechRecognition | null = null
+let recognition: any | null = null
 
 export function startRecognition(
   onResult: (transcript: string, isFinal: boolean) => void,
   onEnd: () => void,
   onError: (error: string) => void
 ): () => void {
-  const SR = (window as unknown as Record<string, unknown>).SpeechRecognition as typeof SpeechRecognition | undefined
-      ?? (window as unknown as Record<string, unknown>).webkitSpeechRecognition as typeof SpeechRecognition | undefined
+  const SR =  (window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition;
   
   if (!SR) {
     onError('Speech recognition not supported in this browser. Try Chrome or Edge.')
@@ -31,7 +30,7 @@ export function startRecognition(
   recognition.maxAlternatives = 1
   recognition.continuous = false
 
-  recognition.onresult = (event) => {
+  recognition.onresult = (event: any) => {
     const result = event.results[event.results.length - 1]
     const transcript = result[0].transcript
     const isFinal = result.isFinal
@@ -43,7 +42,7 @@ export function startRecognition(
     onEnd()
   }
 
-  recognition.onerror = (event) => {
+  recognition.onerror = (event: any) => {
     onError(event.error)
     recognition = null
     onEnd()

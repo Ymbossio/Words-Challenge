@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react'
-import { Target, Volume2, ArrowRight, ArrowLeft } from 'lucide-react'
+import { Volume2, ArrowRight } from 'lucide-react'
 import WORD_CARDSLevel from './data/vocabulary.json'
 import './App.css'
 import { speak } from './lib/speechApi';
@@ -23,7 +23,6 @@ export default function App() {
   const [activeSection, setActiveSection] = useState<SectionKey>('all')
   const [cardIndex, setCardIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
-  const [learned, setLearned] = useState<Set<string>>(new Set())
 
   // Get words based on selected section
   const currentWords = useMemo(() => {
@@ -51,13 +50,6 @@ export default function App() {
   const nextCard = () => {
     setFlipped(false)
     setTimeout(() => setCardIndex(i => i + 1), 150)
-  }
-
-  const markLearned = () => {
-    if (card) {
-      setLearned(s => new Set([...s, card.id]))
-    }
-    nextCard()
   }
 
   const speakWord = () => {
