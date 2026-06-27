@@ -1,6 +1,6 @@
 # 🎯 Vocabulary Builder (Word Challenge)
 
-A modern, interactive English vocabulary learning application built with **React**, **TypeScript**, and **Vite**. 
+A modern, interactive English vocabulary learning application built with **React**, **TypeScript**, and **Vite**.
 
 This app helps users master English vocabulary and common phrases through an intuitive flashcard interface, complete with audio pronunciation, IPA transcriptions, and section-based categorization.
 
@@ -22,17 +22,20 @@ Make sure you have [Node.js](https://nodejs.org/) and a package manager like [pn
 ### Installation
 
 1. Clone the repository:
+
    ```bash
-   git clone https://github.com/yourusername/wordChallenge.git
+   git clone https://github.com/ymbossio/wordChallenge.git
    cd wordChallenge
    ```
 
 2. Install dependencies:
+
    ```bash
    pnpm install
    ```
 
 3. Start the development server:
+
    ```bash
    pnpm run dev
    ```
