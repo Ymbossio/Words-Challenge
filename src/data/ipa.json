@@ -1,0 +1,266 @@
+[
+  { 
+    "symbol": "i:", 
+    "type": "vowel_long", 
+    "example": "see", 
+    "words": ["see", "unique", "please", "machine", "tree", "free", "meal", "clean", "read", "deep", "sleep", "sweet", "peace", "piece", "believe", "receive", "key", "ski", "tea", "meat"] 
+  },
+  { 
+    "symbol": "ɪ", 
+    "type": "vowel_short", 
+    "example": "sit", 
+    "words": ["sit", "city", "build", "women", "hit", "bit", "myth", "gym", "rich", "ship", "lip", "kid", "big", "win", "list", "miss", "king", "give", "live", "milk"] 
+  },
+  { 
+    "symbol": "ʊ", 
+    "type": "vowel_short", 
+    "example": "book", 
+    "words": ["book", "put", "could", "woman", "good", "look", "took", "foot", "wood", "stood", "pull", "push", "full", "bull", "sugar", "cushion", "bush", "hook", "cook", "wolf"] 
+  },
+  { 
+    "symbol": "u:", 
+    "type": "vowel_long", 
+    "example": "too", 
+    "words": ["too", "blue", "group", "shoe", "two", "do", "who", "food", "room", "moon", "true", "fruit", "juice", "suit", "cool", "pool", "fool", "rule", "tool", "smooth"] 
+  },
+  { 
+    "symbol": "e", 
+    "type": "vowel_short", 
+    "example": "ten", 
+    "words": ["ten", "head", "many", "said", "bed", "red", "get", "let", "set", "pet", "met", "net", "yes", "web", "tell", "well", "fell", "sell", "bell", "wet"] 
+  },
+  { 
+    "symbol": "ə", 
+    "type": "vowel_short", 
+    "example": "about", 
+    "words": ["about", "teacher", "police", "supply", "again", "away", "along", "around", "zebra", "sofa", "comma", "china", "doctor", "color", "actor", "mother", "father", "sister", "brother", "famous"] 
+  },
+  { 
+    "symbol": "ɜ:", 
+    "type": "vowel_long", 
+    "example": "bird", 
+    "words": ["bird", "word", "turn", "learn", "girl", "third", "shirt", "skirt", "sir", "fur", "hurt", "burn", "surf", "nurse", "purse", "earth", "heard", "early", "pearl", "work"] 
+  },
+  { 
+    "symbol": "ɔ:", 
+    "type": "vowel_long", 
+    "example": "door", 
+    "words": ["door", "more", "talk", "four", "board", "lord", "floor", "saw", "law", "draw", "flaw", "straw", "raw", "caught", "taught", "bought", "thought", "ought", "walk", "chalk"] 
+  },
+  { 
+    "symbol": "æ", 
+    "type": "vowel_short", 
+    "example": "cat", 
+    "words": ["cat", "apple", "black", "sad", "bad", "mad", "dad", "had", "map", "tap", "nap", "gap", "hat", "bat", "rat", "fat", "mat", "pat", "sat", "flat"] 
+  },
+  { 
+    "symbol": "ʌ", 
+    "type": "vowel_short", 
+    "example": "cup", 
+    "words": ["cup", "love", "blood", "does", "up", "but", "cut", "nut", "hut", "shut", "mud", "bug", "hug", "mug", "rug", "tub", "rub", "sun", "run", "fun"] 
+  },
+  { 
+    "symbol": "ɑ:", 
+    "type": "vowel_long", 
+    "example": "car", 
+    "words": ["car", "father", "half", "heart", "bar", "far", "star", "jar", "park", "dark", "mark", "bark", "shark", "smart", "art", "part", "tart", "cart", "palm", "calm"] 
+  },
+  { 
+    "symbol": "ɒ", 
+    "type": "vowel_short", 
+    "example": "hot", 
+    "words": ["hot", "box", "what", "because", "pot", "lot", "dot", "got", "not", "top", "hop", "mop", "cop", "pop", "shop", "stop", "drop", "crop", "rock", "lock"] 
+  },
+  { 
+    "symbol": "ɪə", 
+    "type": "diphthong", 
+    "example": "here", 
+    "words": ["here", "near", "idea", "real", "ear", "fear", "gear", "hear", "tear", "rear", "clear", "dear", "beer", "cheer", "deer", "steer", "peer", "sneer", "career", "engineer"] 
+  },
+  { 
+    "symbol": "eɪ", 
+    "type": "diphthong", 
+    "example": "say", 
+    "words": ["say", "make", "train", "eight", "day", "play", "may", "way", "pay", "lay", "ray", "stay", "gray", "great", "straight", "weight", "break", "steak", "fake", "lake"] 
+  },
+  { 
+    "symbol": "ʊə", 
+    "type": "diphthong", 
+    "example": "tour", 
+    "words": ["tour", "poor", "sure", "pure", "cure", "lure", "endure", "secure", "mature", "obscure", "fury", "jury", "plural", "rural", "insurance", "tourist", "tournament", "contour", "moor", "boor"] 
+  },
+  { 
+    "symbol": "ɔɪ", 
+    "type": "diphthong", 
+    "example": "boy", 
+    "words": ["boy", "noise", "choice", "voice", "toy", "joy", "coy", "soy", "foil", "soil", "boil", "spoil", "coil", "coin", "join", "point", "joint", "employ", "destroy", "royal"] 
+  },
+  { 
+    "symbol": "əʊ", 
+    "type": "diphthong", 
+    "example": "go", 
+    "words": ["go", "home", "know", "show", "no", "so", "toe", "doe", "foe", "boat", "coat", "goat", "float", "road", "toad", "load", "loan", "moan", "bowl", "soul"] 
+  },
+  { 
+    "symbol": "eə", 
+    "type": "diphthong", 
+    "example": "hair", 
+    "words": ["hair", "there", "care", "where", "air", "fair", "pair", "chair", "stair", "bear", "pear", "wear", "swear", "tear", "share", "bare", "dare", "rare", "stare", "flare"] 
+  },
+  { 
+    "symbol": "aɪ", 
+    "type": "diphthong", 
+    "example": "my", 
+    "words": ["my", "time", "high", "buy", "eye", "lie", "tie", "die", "pie", "sky", "fly", "try", "cry", "dry", "why", "light", "night", "right", "sight", "flight"] 
+  },
+  { 
+    "symbol": "aʊ", 
+    "type": "diphthong", 
+    "example": "now", 
+    "words": ["now", "house", "out", "cow", "how", "bow", "wow", "vow", "loud", "proud", "cloud", "crowd", "round", "sound", "found", "ground", "mouse", "mouth", "south", "count"] 
+  },
+  { 
+    "symbol": "p", 
+    "type": "consonant_unvoiced", 
+    "example": "pen", 
+    "words": ["pen", "top", "apple", "stop", "pay", "put", "pull", "push", "pot", "pan", "pin", "pet", "pad", "park", "part", "post", "past", "copy", "open", "happy"] 
+  },
+  { 
+    "symbol": "b", 
+    "type": "consonant_voiced", 
+    "example": "boy", 
+    "words": ["boy", "job", "baby", "table", "bat", "ball", "bag", "bed", "bus", "book", "box", "big", "bit", "bet", "but", "tub", "rub", "rob", "web", "club"] 
+  },
+  { 
+    "symbol": "t", 
+    "type": "consonant_unvoiced", 
+    "example": "ten", 
+    "words": ["ten", "water", "cat", "stop", "time", "two", "tap", "top", "toy", "tell", "talk", "take", "test", "tall", "pot", "hat", "rat", "bat", "mat", "fat"] 
+  },
+  { 
+    "symbol": "d", 
+    "type": "consonant_voiced", 
+    "example": "dog", 
+    "words": ["dog", "food", "bad", "ready", "day", "do", "dad", "did", "dot", "dip", "dig", "desk", "duck", "door", "dark", "deep", "mad", "sad", "bed", "red"] 
+  },
+  { 
+    "symbol": "tʃ", 
+    "type": "consonant_unvoiced", 
+    "example": "chair", 
+    "words": ["chair", "watch", "nature", "picture", "cheese", "cheap", "chat", "chin", "chop", "chew", "choose", "catch", "match", "patch", "pitch", "witch", "rich", "much", "such", "touch"] 
+  },
+  { 
+    "symbol": "dʒ", 
+    "type": "consonant_voiced", 
+    "example": "job", 
+    "words": ["job", "page", "soldier", "edge", "jump", "just", "joke", "joy", "juice", "join", "judge", "jam", "jar", "jet", "age", "cage", "huge", "magic", "danger", "large"] 
+  },
+  { 
+    "symbol": "k", 
+    "type": "consonant_unvoiced", 
+    "example": "cat", 
+    "words": ["cat", "back", "school", "quiet", "car", "cup", "cap", "kid", "key", "kiss", "keep", "king", "cake", "make", "take", "like", "look", "book", "cook", "walk"] 
+  },
+  { 
+    "symbol": "g", 
+    "type": "consonant_voiced", 
+    "example": "go", 
+    "words": ["go", "dog", "big", "girl", "get", "got", "good", "gap", "gas", "game", "gate", "give", "gold", "golf", "bag", "leg", "pig", "log", "hug", "bug"] 
+  },
+  { 
+    "symbol": "f", 
+    "type": "consonant_unvoiced", 
+    "example": "five", 
+    "words": ["five", "half", "phone", "laugh", "four", "food", "foot", "fish", "fast", "fat", "fan", "fall", "off", "if", "leaf", "beef", "roof", "safe", "soft", "left"] 
+  },
+  { 
+    "symbol": "v", 
+    "type": "consonant_voiced", 
+    "example": "very", 
+    "words": ["very", "have", "live", "seven", "van", "vet", "vest", "visit", "voice", "view", "save", "cave", "wave", "dive", "gave", "move", "prove", "love", "above", "brave"] 
+  },
+  { 
+    "symbol": "θ", 
+    "type": "consonant_unvoiced", 
+    "example": "think", 
+    "words": ["think", "both", "nothing", "mouth", "thin", "thick", "thank", "thief", "thumb", "throw", "three", "path", "bath", "math", "moth", "tooth", "cloth", "breath", "earth", "health"] 
+  },
+  { 
+    "symbol": "ð", 
+    "type": "consonant_voiced", 
+    "example": "the", 
+    "words": ["the", "this", "mother", "with", "that", "then", "them", "those", "these", "they", "there", "though", "father", "brother", "weather", "gather", "feather", "breathe", "bathe", "smooth"] 
+  },
+  { 
+    "symbol": "s", 
+    "type": "consonant_unvoiced", 
+    "example": "six", 
+    "words": ["six", "city", "glass", "ice", "see", "say", "so", "sun", "sit", "set", "sad", "bus", "yes", "miss", "kiss", "pass", "face", "race", "space", "place"] 
+  },
+  { 
+    "symbol": "z", 
+    "type": "consonant_voiced", 
+    "example": "zoo", 
+    "words": ["zoo", "zero", "music", "easy", "zip", "zap", "zen", "zone", "lazy", "crazy", "dizzy", "fuzzy", "buzz", "jazz", "fizz", "quiz", "rose", "nose", "close", "phase"] 
+  },
+  { 
+    "symbol": "ʃ", 
+    "type": "consonant_unvoiced", 
+    "example": "she", 
+    "words": ["she", "sugar", "station", "machine", "shoe", "ship", "shop", "shot", "shut", "share", "show", "sure", "push", "rush", "brush", "crush", "flash", "dash", "crash", "wash"] 
+  },
+  { 
+    "symbol": "ʒ", 
+    "type": "consonant_voiced", 
+    "example": "vision", 
+    "words": ["vision", "measure", "television", "usual", "leisure", "treasure", "pleasure", "casual", "decision", "collision", "division", "conclusion", "illusion", "version", "massage", "garage", "mirage", "prestige", "rouge", "camouflage"] 
+  },
+  { 
+    "symbol": "m", 
+    "type": "consonant_voiced", 
+    "example": "man", 
+    "words": ["man", "make", "time", "summer", "me", "my", "mom", "map", "mat", "mad", "mug", "mud", "jam", "ham", "ram", "dam", "swim", "him", "them", "room"] 
+  },
+  { 
+    "symbol": "n", 
+    "type": "consonant_voiced", 
+    "example": "now", 
+    "words": ["now", "name", "know", "sun", "no", "not", "net", "nut", "nap", "nip", "nod", "pan", "pen", "pin", "run", "fun", "ten", "men", "can", "man"] 
+  },
+  { 
+    "symbol": "ŋ", 
+    "type": "consonant_voiced", 
+    "example": "sing", 
+    "words": ["sing", "song", "think", "English", "ring", "king", "wing", "thing", "long", "wrong", "strong", "bang", "hang", "gang", "bank", "tank", "sink", "pink", "drink", "monkey"] 
+  },
+  { 
+    "symbol": "h", 
+    "type": "consonant_unvoiced", 
+    "example": "hello", 
+    "words": ["hello", "house", "who", "behind", "hi", "he", "how", "hot", "hat", "hit", "hut", "hop", "hen", "ham", "hair", "hear", "here", "hard", "head", "high"] 
+  },
+  { 
+    "symbol": "l", 
+    "type": "consonant_voiced", 
+    "example": "love", 
+    "words": ["love", "look", "tall", "feel", "let", "lot", "lip", "lap", "leg", "log", "call", "fall", "ball", "wall", "hall", "pull", "full", "bull", "cold", "hold"] 
+  },
+  { 
+    "symbol": "r", 
+    "type": "consonant_voiced", 
+    "example": "red", 
+    "words": ["red", "right", "story", "write", "run", "rat", "rug", "rip", "rib", "rub", "rob", "road", "read", "ride", "rock", "wrong", "wrap", "arrow", "sorry", "worry"] 
+  },
+  { 
+    "symbol": "w", 
+    "type": "consonant_voiced", 
+    "example": "we", 
+    "words": ["we", "one", "where", "quick", "way", "win", "wet", "wag", "web", "wood", "wool", "wait", "walk", "wash", "want", "watch", "week", "went", "west", "wind"] 
+  },
+  { 
+    "symbol": "j", 
+    "type": "consonant_voiced", 
+    "example": "yes", 
+    "words": ["yes", "yellow", "use", "student", "you", "your", "year", "young", "yet", "yard", "yell", "yolk", "youth", "beyond", "beauty", "computer", "few", "huge", "music", "human"] 
+  }
+]

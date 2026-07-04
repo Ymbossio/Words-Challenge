@@ -1,0 +1,610 @@
+{
+"present_simple": [
+  { 
+    "id": 1, 
+    "spanish": "Yo hablo inglés muy bien.", 
+    "english": "I speak English very well.", 
+    "ipa": "/aɪ spiːk ˈɪŋɡlɪʃ ˈvɛri wɛl/" 
+  },
+  { 
+    "id": 2, 
+    "spanish": "Ella vive en Nueva York.", 
+    "english": "She lives in New York.", 
+    "ipa": "/ʃiː lɪvz ɪn nuː jɔːrk/" 
+  },
+  { 
+    "id": 3, 
+    "spanish": "Nosotros no trabajamos los domingos.", 
+    "english": "We do not work on Sundays.", 
+    "ipa": "/wiː duː nɒt wɜːrk ɒn ˈsʌndeɪz/" 
+  },
+  { 
+    "id": 4, 
+    "spanish": "¿Te gusta la música rock?", 
+    "english": "Do you like rock music?", 
+    "ipa": "/duː juː laɪk rɒk ˈmjuːzɪk/" 
+  },
+  { 
+    "id": 5, 
+    "spanish": "El tren sale a las ocho.", 
+    "english": "The train leaves at eight.", 
+    "ipa": "/ðə treɪn liːvz æt eɪt/" 
+  },
+  { 
+    "id": 6, 
+    "spanish": "Él juega tenis cada fin de semana.", 
+    "english": "He plays tennis every weekend.", 
+    "ipa": "/hiː pleɪz ˈtɛnɪs ˈɛvri ˈwiːkɛnd/" 
+  },
+  { 
+    "id": 7, 
+    "spanish": "Ellos estudian matemáticas en la escuela.", 
+    "english": "They study math at school.", 
+    "ipa": "/ðeɪ ˈstʌdi mæθ æt skuːl/" 
+  },
+  { 
+    "id": 8, 
+    "spanish": "Yo no como carne.", 
+    "english": "I don't eat meat.", 
+    "ipa": "/aɪ doʊnt iːt miːt/" 
+  },
+  { 
+    "id": 9, 
+    "spanish": "¿Ella sabe la respuesta?", 
+    "english": "Does she know the answer?", 
+    "ipa": "/dʌz ʃiː noʊ ði ˈænsər/" 
+  },
+  { 
+    "id": 10, 
+    "spanish": "El sol sale por el este.", 
+    "english": "The sun rises in the east.", 
+    "ipa": "/ðə sʌn ˈraɪzɪz ɪn ði iːst/" 
+  },
+  { 
+    "id": 11, 
+    "spanish": "Nosotros siempre vemos películas los viernes.", 
+    "english": "We always watch movies on Fridays.", 
+    "ipa": "/wiː ˈɔːlweɪz wɒtʃ ˈmuːviz ɒn ˈfraɪdeɪz/" 
+  },
+  { 
+    "id": 12, 
+    "spanish": "Él no conduce al trabajo.", 
+    "english": "He doesn't drive to work.", 
+    "ipa": "/hiː ˈdʌzənt draɪv tuː wɜːrk/" 
+  },
+  { 
+    "id": 13, 
+    "spanish": "Mi perro ladra fuerte.", 
+    "english": "My dog barks loudly.", 
+    "ipa": "/maɪ dɒɡ bɑːrks ˈlaʊdli/" 
+  },
+  { 
+    "id": 14, 
+    "spanish": "¿Ellos hablan español?", 
+    "english": "Do they speak Spanish?", 
+    "ipa": "/duː ðeɪ spiːk ˈspænɪʃ/" 
+  },
+  { 
+    "id": 15, 
+    "spanish": "Ella lee un libro cada mes.", 
+    "english": "She reads a book every month.", 
+    "ipa": "/ʃiː riːdz ə bʊk ˈɛvri mʌnθ/" 
+  },
+  { 
+    "id": 16, 
+    "spanish": "El agua hierve a 100 grados.", 
+    "english": "Water boils at 100 degrees.", 
+    "ipa": "/ˈwɔːtər bɔɪlz æt wʌn ˈhʌndrəd dɪˈɡriːz/" 
+  },
+  { 
+    "id": 17, 
+    "spanish": "Usualmente me despierto a las 7 AM.", 
+    "english": "I usually wake up at 7 AM.", 
+    "ipa": "/aɪ ˈjuːʒuəli weɪk ʌp æt sɛvən eɪ ɛm/" 
+  },
+  { 
+    "id": 18, 
+    "spanish": "Tú no me escuchas.", 
+    "english": "You don't listen to me.", 
+    "ipa": "/juː doʊnt ˈlɪsən tuː miː/" 
+  },
+  { 
+    "id": 19, 
+    "spanish": "¿Él tiene un auto?", 
+    "english": "Does he have a car?", 
+    "ipa": "/dʌz hiː hæv ə kɑːr/" 
+  },
+  { 
+    "id": 20, 
+    "spanish": "Los gatos duermen mucho.", 
+    "english": "Cats sleep a lot.", 
+    "ipa": "/kæts sliːp ə lɒt/" 
+  },
+  { 
+    "id": 21, 
+    "spanish": "A ella no le gusta la comida picante.", 
+    "english": "She doesn't like spicy food.", 
+    "ipa": "/ʃiː ˈdʌzənt laɪk ˈspaɪsi fuːd/" 
+  },
+  { 
+    "id": 22, 
+    "spanish": "Nosotros viajamos a Europa cada verano.", 
+    "english": "We travel to Europe every summer.", 
+    "ipa": "/wiː ˈtrævəl tuː ˈjʊərəp ˈɛvri ˈsʌmər/" 
+  },
+  { 
+    "id": 23, 
+    "spanish": "¿Necesito un boleto?", 
+    "english": "Do I need a ticket?", 
+    "ipa": "/duː aɪ niːd ə ˈtɪkɪt/" 
+  },
+  { 
+    "id": 24, 
+    "spanish": "La tienda abre a las 9 AM.", 
+    "english": "The store opens at 9 AM.", 
+    "ipa": "/ðə stɔːr ˈoʊpənz æt naɪn eɪ ɛm/" 
+  },
+  { 
+    "id": 25, 
+    "spanish": "Ellos no entienden la pregunta.", 
+    "english": "They don't understand the question.", 
+    "ipa": "/ðeɪ doʊnt ˌʌndərˈstænd ðə ˈkwɛstʃən/" 
+  }
+],
+ "present_continuous": [
+  { 
+    "id": 6, 
+    "spanish": "Estoy estudiando inglés ahora.", 
+    "english": "I am studying English now.", 
+    "ipa": "/aɪ æm ˈstʌdiɪŋ ˈɪŋɡlɪʃ naʊ/" 
+  },
+  { 
+    "id": 7, 
+    "spanish": "Ella está leyendo un libro.", 
+    "english": "She is reading a book.", 
+    "ipa": "/ʃiː ɪz ˈriːdɪŋ ə bʊk/" 
+  },
+  { 
+    "id": 8, 
+    "spanish": "Ellos no están prestando atención.", 
+    "english": "They are not paying attention.", 
+    "ipa": "/ðeɪ ɑːr nɒt ˈpeɪɪŋ əˈtɛnʃən/" 
+  },
+  { 
+    "id": 9, 
+    "spanish": "¿Qué estás haciendo?", 
+    "english": "What are you doing?", 
+    "ipa": "/wɒt ɑːr juː ˈduːɪŋ/" 
+  },
+  { 
+    "id": 10, 
+    "spanish": "Está lloviendo muy fuerte.", 
+    "english": "It is raining very hard.", 
+    "ipa": "/ɪt ɪz ˈreɪnɪŋ ˈvɛri hɑːrd/" 
+  },
+  { 
+    "id": 11, 
+    "spanish": "Nosotros estamos viendo una película ahora mismo.", 
+    "english": "We are watching a movie right now.", 
+    "ipa": "/wiː ɑːr ˈwɒtʃɪŋ ə ˈmuːvi raɪt naʊ/" 
+  },
+  { 
+    "id": 12, 
+    "spanish": "Él está cocinando la cena para nosotros.", 
+    "english": "He is cooking dinner for us.", 
+    "ipa": "/hiː ɪz ˈkʊkɪŋ ˈdɪnər fɔːr ʌs/" 
+  },
+  { 
+    "id": 13, 
+    "spanish": "¿Me estás escuchando?", 
+    "english": "Are you listening to me?", 
+    "ipa": "/ɑːr juː ˈlɪsənɪŋ tuː miː/" 
+  },
+  { 
+    "id": 14, 
+    "spanish": "No estoy trabajando hoy.", 
+    "english": "I am not working today.", 
+    "ipa": "/aɪ æm nɒt ˈwɜːrkɪŋ təˈdeɪ/" 
+  },
+  { 
+    "id": 15, 
+    "spanish": "El perro está durmiendo en el sofá.", 
+    "english": "The dog is sleeping on the sofa.", 
+    "ipa": "/ðə dɒɡ ɪz ˈsliːpɪŋ ɒn ðə ˈsoʊfə/" 
+  },
+  { 
+    "id": 16, 
+    "spanish": "Ella está hablando por teléfono.", 
+    "english": "She is talking on the phone.", 
+    "ipa": "/ʃiː ɪz ˈtɔːkɪŋ ɒn ðə foʊn/" 
+  },
+  { 
+    "id": 17, 
+    "spanish": "Ellos están jugando fútbol en el parque.", 
+    "english": "They are playing football in the park.", 
+    "ipa": "/ðeɪ ɑːr ˈpleɪɪŋ ˈfʊtbɔːl ɪn ðə pɑːrk/" 
+  },
+  { 
+    "id": 18, 
+    "spanish": "¿Él viene a la fiesta?", 
+    "english": "Is he coming to the party?", 
+    "ipa": "/ɪz hiː ˈkʌmɪŋ tuː ðə ˈpɑːrti/" 
+  },
+  { 
+    "id": 19, 
+    "spanish": "No vamos a salir esta noche.", 
+    "english": "We are not going out tonight.", 
+    "ipa": "/wiː ɑːr nɒt ˈɡoʊɪŋ aʊt təˈnaɪt/" 
+  },
+  { 
+    "id": 20, 
+    "spanish": "Los niños están corriendo en el jardín.", 
+    "english": "The kids are running in the garden.", 
+    "ipa": "/ðə kɪdz ɑːr ˈrʌnɪŋ ɪn ðə ˈɡɑːrdən/" 
+  },
+  { 
+    "id": 21, 
+    "spanish": "Estoy esperando el autobús.", 
+    "english": "I am waiting for the bus.", 
+    "ipa": "/aɪ æm ˈweɪtɪŋ fɔːr ðə bʌs/" 
+  },
+  { 
+    "id": 22, 
+    "spanish": "¿Por qué estás llorando?", 
+    "english": "Why are you crying?", 
+    "ipa": "/waɪ ɑːr juː ˈkraɪɪŋ/" 
+  },
+  { 
+    "id": 23, 
+    "spanish": "Los pájaros están cantando afuera.", 
+    "english": "The birds are singing outside.", 
+    "ipa": "/ðə bɜːrdz ɑːr ˈsɪŋɪŋ ˌaʊtˈsaɪd/" 
+  },
+  { 
+    "id": 24, 
+    "spanish": "Él no lleva puesta una chaqueta.", 
+    "english": "He is not wearing a jacket.", 
+    "ipa": "/hiː ɪz nɒt ˈwɛərɪŋ ə ˈdʒækɪt/" 
+  },
+  { 
+    "id": 25, 
+    "spanish": "¿Se están quedando en un hotel?", 
+    "english": "Are they staying at a hotel?", 
+    "ipa": "/ɑːr ðeɪ ˈsteɪɪŋ æt ə hoʊˈtɛl/" 
+  },
+  { 
+    "id": 26, 
+    "spanish": "Ella está aprendiendo a conducir.", 
+    "english": "She is learning to drive.", 
+    "ipa": "/ʃiː ɪz ˈlɜːrnɪŋ tuː draɪv/" 
+  },
+  { 
+    "id": 27, 
+    "spanish": "Estoy escribiendo un correo electrónico.", 
+    "english": "I am writing an email.", 
+    "ipa": "/aɪ æm ˈraɪtɪŋ ən ˈiːmeɪl/" 
+  },
+  { 
+    "id": 28, 
+    "spanish": "El profesor está explicando la lección.", 
+    "english": "The teacher is explaining the lesson.", 
+    "ipa": "/ðə ˈtiːtʃər ɪz ɪkˈspleɪnɪŋ ðə ˈlɛsən/" 
+  },
+  { 
+    "id": 29, 
+    "spanish": "Estamos almorzando.", 
+    "english": "We are having lunch.", 
+    "ipa": "/wiː ɑːr ˈhævɪŋ lʌntʃ/" 
+  },
+  { 
+    "id": 30, 
+    "spanish": "¿Está nevando?", 
+    "english": "Is it snowing?", 
+    "ipa": "/ɪz ɪt ˈsnoʊɪŋ/" 
+  }
+],
+"present_perfect": [
+  { 
+    "id": 11, 
+    "spanish": "He comido pizza hoy.", 
+    "english": "I have eaten pizza today.", 
+    "ipa": "/aɪ hæv ˈiːtən ˈpiːtsə təˈdeɪ/" 
+  },
+  { 
+    "id": 12, 
+    "spanish": "Ella nunca ha estado en París.", 
+    "english": "She has never been to Paris.", 
+    "ipa": "/ʃiː hæz ˈnɛvər bɪn tuː ˈpærɪs/" 
+  },
+  { 
+    "id": 13, 
+    "spanish": "Nosotros hemos terminado nuestro trabajo.", 
+    "english": "We have finished our work.", 
+    "ipa": "/wiː hæv ˈfɪnɪʃt aʊər wɜːrk/" 
+  },
+  { 
+    "id": 14, 
+    "spanish": "¿Has visto esa película?", 
+    "english": "Have you seen that movie?", 
+    "ipa": "/hæv juː siːn ðæt ˈmuːvi/" 
+  },
+  { 
+    "id": 15, 
+    "spanish": "Él no me ha llamado todavía.", 
+    "english": "He has not called me yet.", 
+    "ipa": "/hiː hæz nɒt kɔːld miː jɛt/" 
+  },
+  { 
+    "id": 16, 
+    "spanish": "Ellos han comprado un auto nuevo.", 
+    "english": "They have bought a new car.", 
+    "ipa": "/ðeɪ hæv bɔːt ə nuː kɑːr/" 
+  },
+  { 
+    "id": 17, 
+    "spanish": "He vivido aquí por cinco años.", 
+    "english": "I have lived here for five years.", 
+    "ipa": "/aɪ hæv lɪvd hɪər fɔːr faɪv jɪərz/" 
+  },
+  { 
+    "id": 18, 
+    "spanish": "¿Ha encontrado ella sus llaves?", 
+    "english": "Has she found her keys?", 
+    "ipa": "/hæz ʃiː faʊnd hɜːr kiːz/" 
+  },
+  { 
+    "id": 19, 
+    "spanish": "No nos hemos conocido antes.", 
+    "english": "We haven't met before.", 
+    "ipa": "/wiː ˈhævənt mɛt bɪˈfɔːr/" 
+  },
+  { 
+    "id": 20, 
+    "spanish": "Ha llovido todo el día.", 
+    "english": "It has rained all day.", 
+    "ipa": "/ɪt hæz reɪnd ɔːl deɪ/" 
+  },
+  { 
+    "id": 21, 
+    "spanish": "He perdido mi cartera.", 
+    "english": "I have lost my wallet.", 
+    "ipa": "/aɪ hæv lɒst maɪ ˈwɒlɪt/" 
+  },
+  { 
+    "id": 22, 
+    "spanish": "¿Ya han llegado?", 
+    "english": "Have they arrived yet?", 
+    "ipa": "/hæv ðeɪ əˈraɪvd jɛt/" 
+  },
+  { 
+    "id": 23, 
+    "spanish": "Él ha trabajado allí desde 2020.", 
+    "english": "He has worked there since 2020.", 
+    "ipa": "/hiː hæz wɜːrkt ðɛər sɪns ˈtwɛnti ˈtwɛnti/" 
+  },
+  { 
+    "id": 24, 
+    "spanish": "Ella ha escrito tres libros.", 
+    "english": "She has written three books.", 
+    "ipa": "/ʃiː hæz ˈrɪtən θriː bʊks/" 
+  },
+  { 
+    "id": 25, 
+    "spanish": "Ya hemos comido.", 
+    "english": "We have already eaten.", 
+    "ipa": "/wiː hæv ɔːlˈrɛdi ˈiːtən/" 
+  },
+  { 
+    "id": 26, 
+    "spanish": "¿Alguna vez has probado el sushi?", 
+    "english": "Have you ever tried sushi?", 
+    "ipa": "/hæv juː ˈɛvər traɪd ˈsuːʃi/" 
+  },
+  { 
+    "id": 27, 
+    "spanish": "Él no ha dormido bien últimamente.", 
+    "english": "He hasn't slept well lately.", 
+    "ipa": "/hiː ˈhæzənt slɛpt wɛl ˈleɪtli/" 
+  },
+  { 
+    "id": 28, 
+    "spanish": "He olvidado su nombre.", 
+    "english": "I have forgotten his name.", 
+    "ipa": "/aɪ hæv fərˈɡɒtən hɪz neɪm/" 
+  },
+  { 
+    "id": 29, 
+    "spanish": "Ellos acaban de irse.", 
+    "english": "They have just left.", 
+    "ipa": "/ðeɪ hæv dʒʌst lɛft/" 
+  },
+  { 
+    "id": 30, 
+    "spanish": "¿Ha venido el cartero?", 
+    "english": "Has the postman come?", 
+    "ipa": "/hæz ðə ˈpoʊstmən kʌm/" 
+  },
+  { 
+    "id": 31, 
+    "spanish": "Ella ha ganado la competencia.", 
+    "english": "She has won the competition.", 
+    "ipa": "/ʃiː hæz wʌn ðə ˌkɒmpəˈtɪʃən/" 
+  },
+  { 
+    "id": 32, 
+    "spanish": "No hemos decidido todavía.", 
+    "english": "We haven't decided yet.", 
+    "ipa": "/wiː ˈhævənt dɪˈsaɪdɪd jɛt/" 
+  },
+  { 
+    "id": 33, 
+    "spanish": "Lo he conocido por mucho tiempo.", 
+    "english": "I have known him for a long time.", 
+    "ipa": "/aɪ hæv noʊn hɪm fɔːr ə lɒŋ taɪm/" 
+  },
+  { 
+    "id": 34, 
+    "spanish": "¿Has cerrado la puerta con llave?", 
+    "english": "Have you locked the door?", 
+    "ipa": "/hæv juː lɒkt ðə dɔːr/" 
+  },
+  { 
+    "id": 35, 
+    "spanish": "El tren ya ha partido.", 
+    "english": "The train has already departed.", 
+    "ipa": "/ðə treɪn hæz ɔːlˈrɛdi dɪˈpɑːrtɪd/" 
+  }
+],
+"past_simple": [
+  { 
+    "id": 16, 
+    "spanish": "Yo fui al cine ayer.", 
+    "english": "I went to the cinema yesterday.", 
+    "ipa": "/aɪ wɛnt tuː ðə ˈsɪnəmə ˈjɛstərdeɪ/" 
+  },
+  { 
+    "id": 17, 
+    "spanish": "Ella compró un coche nuevo el mes pasado.", 
+    "english": "She bought a new car last month.", 
+    "ipa": "/ʃiː bɔːt ə nuː kɑːr læst mʌnθ/" 
+  },
+  { 
+    "id": 18, 
+    "spanish": "Nosotros no vimos a Juan en la fiesta.", 
+    "english": "We did not see Juan at the party.", 
+    "ipa": "/wiː dɪd nɒt siː hwɑːn æt ðə ˈpɑːrti/" 
+  },
+  { 
+    "id": 19, 
+    "spanish": "¿Dónde encontraste mis llaves?", 
+    "english": "Where did you find my keys?", 
+    "ipa": "/wɛər dɪd juː faɪnd maɪ kiːz/" 
+  },
+  { 
+    "id": 20, 
+    "spanish": "El concierto terminó muy tarde.", 
+    "english": "The concert finished very late.", 
+    "ipa": "/ðə ˈkɒnsərt ˈfɪnɪʃt ˈvɛri leɪt/" 
+  },
+  { 
+    "id": 21, 
+    "spanish": "Él me llamó anoche.", 
+    "english": "He called me last night.", 
+    "ipa": "/hiː kɔːld miː læst naɪt/" 
+  },
+  { 
+    "id": 22, 
+    "spanish": "Ellos viajaron a España el año pasado.", 
+    "english": "They traveled to Spain last year.", 
+    "ipa": "/ðeɪ ˈtrævəld tuː speɪn læst jɪər/" 
+  },
+  { 
+    "id": 23, 
+    "spanish": "Yo no dormí bien.", 
+    "english": "I didn't sleep well.", 
+    "ipa": "/aɪ ˈdɪdənt sliːp wɛl/" 
+  },
+  { 
+    "id": 24, 
+    "spanish": "¿Desayunaste?", 
+    "english": "Did you eat breakfast?", 
+    "ipa": "/dɪd juː iːt ˈbrɛkfəst/" 
+  },
+  { 
+    "id": 25, 
+    "spanish": "El perro se comió mi tarea.", 
+    "english": "The dog ate my homework.", 
+    "ipa": "/ðə dɒɡ eɪt maɪ ˈhoʊmwɜːrk/" 
+  },
+  { 
+    "id": 26, 
+    "spanish": "Ella escribió una carta a su amiga.", 
+    "english": "She wrote a letter to her friend.", 
+    "ipa": "/ʃiː roʊt ə ˈlɛtər tuː hɜːr frɛnd/" 
+  },
+  { 
+    "id": 27, 
+    "spanish": "Nosotros ganamos el partido.", 
+    "english": "We won the game.", 
+    "ipa": "/wiː wʌn ðə ɡeɪm/" 
+  },
+  { 
+    "id": 28, 
+    "spanish": "No entendí la lección.", 
+    "english": "I didn't understand the lesson.", 
+    "ipa": "/aɪ ˈdɪdənt ˌʌndərˈstænd ðə ˈlɛsən/" 
+  },
+  { 
+    "id": 29, 
+    "spanish": "¿A qué hora llegaste?", 
+    "english": "What time did you arrive?", 
+    "ipa": "/wɒt taɪm dɪd juː əˈraɪv/" 
+  },
+  { 
+    "id": 30, 
+    "spanish": "El tren salió hace diez minutos.", 
+    "english": "The train left ten minutes ago.", 
+    "ipa": "/ðə treɪn lɛft tɛn ˈmɪnɪts əˈɡoʊ/" 
+  },
+  { 
+    "id": 31, 
+    "spanish": "Él perdió su trabajo.", 
+    "english": "He lost his job.", 
+    "ipa": "/hiː lɒst hɪz dʒɒb/" 
+  },
+  { 
+    "id": 32, 
+    "spanish": "Ellos no vinieron a la reunión.", 
+    "english": "They didn't come to the meeting.", 
+    "ipa": "/ðeɪ ˈdɪdənt kʌm tuː ðə ˈmiːtɪŋ/" 
+  },
+  { 
+    "id": 33, 
+    "spanish": "¿Viste las noticias?", 
+    "english": "Did you watch the news?", 
+    "ipa": "/dɪd juː wɒtʃ ðə nuːz/" 
+  },
+  { 
+    "id": 34, 
+    "spanish": "Me desperté muy temprano hoy.", 
+    "english": "I woke up very early today.", 
+    "ipa": "/aɪ woʊk ʌp ˈvɛri ˈɜːrli təˈdeɪ/" 
+  },
+  { 
+    "id": 35, 
+    "spanish": "Ella tomó un vaso de agua.", 
+    "english": "She drank a glass of water.", 
+    "ipa": "/ʃiː dræŋk ə ɡlæs ɒv ˈwɔːtər/" 
+  },
+  { 
+    "id": 36, 
+    "spanish": "Nosotros caminamos en el parque.", 
+    "english": "We walked in the park.", 
+    "ipa": "/wiː wɔːkt ɪn ðə pɑːrk/" 
+  },
+  { 
+    "id": 37, 
+    "spanish": "Él no sabía la respuesta.", 
+    "english": "He didn't know the answer.", 
+    "ipa": "/hiː ˈdɪdənt noʊ ði ˈænsər/" 
+  },
+  { 
+    "id": 38, 
+    "spanish": "¿Por qué lloró el bebé?", 
+    "english": "Why did the baby cry?", 
+    "ipa": "/waɪ dɪd ðə ˈbeɪbi kraɪ/" 
+  },
+  { 
+    "id": 39, 
+    "spanish": "Leí ese libro en dos días.", 
+    "english": "I read that book in two days.", 
+    "ipa": "/aɪ rɛd ðæt bʊk ɪn tuː deɪz/" 
+  },
+  { 
+    "id": 40, 
+    "spanish": "Cerramos la tienda a las ocho.", 
+    "english": "We closed the store at eight.", 
+    "ipa": "/wiː kloʊzd ðə stɔːr æt eɪt/" 
+  }
+]
+}
