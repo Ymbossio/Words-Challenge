@@ -114,3 +114,22 @@
 .back-btn:hover {
   color: #fff;
 }
+
+@media (max-width: 768px) {
+  .ipa-grid {
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .ipa-tile {
+    padding: 0.75rem 0.25rem;
+  }
+
+  .ipa-symbol {
+    font-size: 1.5rem;
+  }
+
+  .ipa-example {
+    font-size: 0.6rem;
+  }
+}
